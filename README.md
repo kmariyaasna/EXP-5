@@ -60,15 +60,14 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 ## CIRCUIT DIAGRAM
 
 ### A. Line regulation
-
-<img width="1920" height="1080" alt="Screenshot (36)" src="https://github.com/user-attachments/assets/281cfef1-f224-436e-9d86-34ecf8489908" />
+<img width="1600" height="910" alt="beee5" src="https://github.com/user-attachments/assets/96da33f8-44f5-4d8b-9195-391df20ecd6e" />
 
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-<img width="1920" height="1080" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/0ef73482-66ac-4085-a557-66f7270e5375" />
+<img width="1600" height="887" alt="beee5 1" src="https://github.com/user-attachments/assets/71e69353-b5d0-4287-abad-de6ca6f40493" />
 
 
 **Figure 2:** Zener voltage regulator – load regulation
@@ -78,14 +77,16 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 Build the Zener regulator circuit in Proteus using the 1N4735A, the series resistor and the load. Vary the input voltage (line regulation) and the load resistance (load regulation), and paste screenshots showing the meter readings.
 
 ### A. Line regulation – simulation
+<img width="1917" height="1074" alt="Screenshot 2026-11-29 142135" src="https://github.com/user-attachments/assets/3fbec79a-7ca7-4ca6-af99-fe579e206194" />
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+
 
 **Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="1917" height="1078" alt="Screenshot 2026-11-29 142059" src="https://github.com/user-attachments/assets/78002583-1243-4acf-871f-7812ffdab5b5" />
+
 
 **Figure 4:** Proteus simulation – load regulation
 
@@ -107,12 +108,12 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | 600 | 5.21 |
-| 2 | 300 | 5.20 |
-| 3 | 200 | 5.20 |
+| 1 | 700 | 5.21 |
+| 2 | 600 | 5.21 |
+| 3 | 500 | 5.20 |
 | 4 | 400 | 5.20 |
-| 5 | 100 | 5.19 |
-| 6 | 700 | 5.21 |
+| 5 | 300 | 5.20 |
+| 6 | 100 | 5.19 |
 
 
 ## FORMULAE
